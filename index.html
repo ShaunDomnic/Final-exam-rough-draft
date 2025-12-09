@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Cars</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <header>
+        <h1>Exotic Cars</h1>
+        <p>Check out rare cars and pick your favorites!</p>
+    </header>
+
+    <nav>
+        <a href="#cars">Inventory</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="cars">
+        <h2>Available Cars</h2>
+
+        <div class="car-card">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.VcBwt5zdoMlsdmVETycbTgHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pagani Huayra">
+            <h3>Pagani Huayra</h3>
+            <p>$2,600,000 • 720 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://static1.topspeedimages.com/wordpress/wp-content/uploads/2023/01/mclaren-senna.jpg" alt="McLaren Senna">
+            <h3>McLaren Senna</h3>
+            <p>$1,000,000 • 800 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.PeDNVBaobL7qAstwqDYwpwHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="LaFerrari">
+            <h3>LaFerrari</h3>
+            <p>$1,400,000 • 950 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.qsKr47-7uvVNHES-fZGnQgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Aston Martin Valkyrie">
+            <h3>Aston Martin Valkyrie</h3>
+            <p>$3,000,000 • 1,160 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.1AyB1BRPqo2pAllc_QHABQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Lamborghini Huracan">
+            <h3>Lamborghini Huracan</h3>
+            <p>$210,000 • 610 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://th.bing.com/th/id/R.66df4bc9e99763e82ac471e534585b25?rik=%2fXtKokmSTVihxQ&riu=http%3a%2f%2fwallpapercave.com%2fwp%2fGyPDyXj.jpg&ehk=WFjXmhGztLXj6hrwKQj1c4lkQlE25rs%2fBbmmkb%2fykd4%3d&risl=&pid=ImgRaw&r=0" alt="Porsche 918 Spyder">
+            <h3>Porsche 918 Spyder</h3>
+            <p>$845,000 • 887 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_%281%29%2C_5._April_2012%2C_D%C3%BCsseldorf.jpg/2560px-Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_%281%29%2C_5._April_2012%2C_D%C3%BCsseldorf.jpg" alt="Bugatti Veyron">
+            <h3>Bugatti Veyron</h3>
+            <p>$1,700,000 • 1,200 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.UUwRo5Db_Ck3lCbHefk7mAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ford GT500">
+            <h3>Ford GT500</h3>
+            <p>$70,000 • 760 HP • Manual</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://www.hdcarwallpapers.com/download/koenigsegg_jesko_prototype_2019_4k_2-1920x1080.jpg" alt="Koenigsegg Jesko">
+            <h3>Koenigsegg Jesko</h3>
+            <p>$3,000,000 • 1,600 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://platform.cstatic-images.com/large/in/v2/ebf873a7-be19-4a9b-94bd-79b364908bb0/a672b9de-b3cd-4158-92f7-894e19c54f28/M18DECyG-PCafTi7MamH_ctutt4.jpg" alt="Nissan GTR">
+            <h3>Nissan GTR</h3>
+            <p>$115,000 • 600 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.zylVKGaZeDHA_4XSk4aXvgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="BMW M3 Competition">
+            <h3>BMW M3 Competition</h3>
+            <p>$75,000 • 503 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://bringatrailer.com/wp-content/uploads/2022/11/2016_dodge_viper-acr_two-63403.jpg" alt="Dodge Viper">
+            <h3>Dodge Viper</h3>
+            <p>$95,000 • 645 HP • Manual</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.AgPM_FySsPWXX089PIsBTgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Audi R8">
+            <h3>Audi R8</h3>
+            <p>$150,000 • 562 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://th.bing.com/th/id/R.9cd87443b7ff0b37dbddb514f2b42648?rik=oz2obOc6pl9qIg&pid=ImgRaw&r=0" alt="Ford GT 2017">
+            <h3>Ford GT (2017)</h3>
+            <p>$500,000 • 647 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+        <div class="car-card">
+            <img src="https://cdn.motor1.com/images/mgl/Q8bqN/s1/lamborghini-aventador-svj.jpg" alt="Lamborghini Aventador">
+            <h3>Lamborghini Aventador</h3>
+            <p>$421,000 • 730 HP • Automatic</p>
+            <button class="details-btn">View Details</button>
+            <button class="buy-btn" onclick="inquire()">Buy / Inquire Now</button>
+        </div>
+
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us!</h2>
+        <p>Contact exocticcars@gmail.com for questions and test drives!!</p>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>

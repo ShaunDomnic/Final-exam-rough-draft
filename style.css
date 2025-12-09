@@ -1,0 +1,55 @@
+/* ID selector */
+#main-container {
+    background-color: #f0f0f0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Class selector */
+.car-card {
+    width: 250px;
+    background-color: white;
+    padding: 15px;          /* padding included */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    margin: 10px;           /* margin added */
+    position: relative;     /* positioning added */
+}
+
+/* Descendant selector */
+.car-card h3 {
+    margin: 10px 0 5px 0;
+}
+
+/* Descendant selector */
+.car-card p {
+    margin: 0 0 10px 0;
+}
+
+/* Element selector */
+img {
+    width: 200px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;         /* center image */
+}
+
+/* Class selector */
+.details-btn {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Pseudo-class selector */
+.details-btn:hover {
+    background-color: #0056b3;
+}
